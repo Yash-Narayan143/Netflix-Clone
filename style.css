@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+.main{
+    background-image: url(assets/images/bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 96vh;
+    position: relative;
+}
+.main .box{
+    height: 96vh;
+    width: 100%;
+    opacity: 0.69;
+    background-color: black;
+    position: absolute;
+    top: 0%;
+}
+nav{
+    display: flex;
+    max-width: 75vw;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    position: relative;
+    z-index: 1;
+    padding-top: 6px;
+}
+nav img{
+    height: 40px;
+}
+.hero{
+    font-family: "Martel Sans", sans-serif;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    height: calc(100% - 100px);
+    position: relative;
+    gap: 22px;
+    padding: 30px;
+}
+.hero> :nth-child(1){
+    font-weight: 900;
+    font-size: 48px;
+    text-align: center;
+}
+.hero> :nth-child(2){
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+.hero> :nth-child(3){
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+body{
+    background-color: black;
+}
+.seperation{
+    height: 8px;
+    background-color: rgb(67, 64, 64);
+    opacity: .5;
+    z-index: 20;
+}
+.btn{
+    font-size: 16px;
+    padding: 3px 12px;
+    color: white;
+    background-color: rgba(23, 23, 23, .2);
+    border: 1px solid rgba(199, 194, 194, 0.6);
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+.btn-red{
+    background-color: red;
+}
+.btn-red-gs{
+    background-color: red;
+    font-size: 24px;
+    padding: 10px 20px;
+}
+div input{
+    font-size: 18px;
+    padding: 12px 80px 14px 10px;
+    background-color: rgba(23, 23, 23, .5);
+    border: 1px solid rgba(132, 127, 127, 0.6);
+    color: white;
+}
+.first{
+    display: flex;
+    justify-content: center;
+    max-width: 80vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+}
+.secimg img{
+    width: 555px;
+}
+.secimg{
+    position: relative;
+} 
+.secimg video{
+    position: absolute  ;
+    top: 51px;
+    right: 0%;
+    z-index: -1;
+    width: 555px;
+}
+.first > div :nth-child(1){
+    font-size: 48px;
+    font-weight: 900;
+}
+.first > div :nth-child(2){
+    font-size: 24px;
+    font-weight: 400;
+}
+.first > div{
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
+.faq{
+    background-color: black;
+    color: white;
+    padding: 34px;
+}
+.faq h1{
+    text-align: center;
+    font-size: 48px;
+}
+.faqbox:hover{
+    background-color: #414141;
+}
+.faqbox{
+    transition: all .5s ease-in-out;
+    display: flex;
+    background-color: #2d2d2d;
+    padding: 24px;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 73vw;
+    margin: 34px auto;
+    cursor: pointer;
+    font-size: 24px;
+    gap: 1px;
+}
+.faqbox svg{
+    filter: invert(1);
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+footer{
+    max-width: 60vw;
+    margin: auto;
+    color: white;
+    padding: 14px;
+}
+.footer-item a{
+    font-size: 14px;
+    color: white;
+}
+footer .questions{
+    padding: 34px 0;
+}
+@media screen and (max-width:1200px) {
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .first{
+        flex-wrap: wrap;
+    }
+    .secimg img{
+        width: 350px;
+    }
+    .secimg video{
+        width: 350px;
+    }
+    .hero> :nth-child(1){
+        font-size: 32px;
+    }
+    .hero> :nth-child(2){
+        font-size: 18px;
+    }
+    .hero> :nth-child(3){
+        font-size: 18px;
+    }
+    nav{
+        max-width: 90vw;
+    }
+    .faq h1{
+        font-size: 32px;
+    }
+    footer{
+        max-width: 90vw;
+    }
+    .footer-item{
+        align-items: center;
+    }
+}
